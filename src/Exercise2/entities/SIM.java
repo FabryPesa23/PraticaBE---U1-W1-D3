@@ -1,18 +1,18 @@
 package Exercise2.entities;
 
 public class SIM {
+    // ATTRIBUTI
     private String numeroTelefono;
     private double credito;
     private Chiamata[] ultimeChiamate;
 
-    // Costruttore
+    // COSTRUTTORI
     public SIM(String numeroTelefono, double credito, Chiamata[] chiamatePrecedenti) {
+        // COSTRUTTORI
         this.numeroTelefono = numeroTelefono;
         this.credito = credito;
         this.ultimeChiamate = chiamatePrecedenti;
-    } // <--- Questa chiude il COSTRUTTORE
-
-    // Metodo di stampa (DEVE stare dentro la classe SIM)
+    }
     public void stampaDatiSIM() {
         System.out.println("SIM Numero: " + this.numeroTelefono);
         System.out.println("Credito residuo: " + this.credito + "€");
@@ -22,7 +22,6 @@ public class SIM {
             if (ultimeChiamate[i] == null) {
                 System.out.println((i + 1) + ": Nessuna chiamata registrata");
             } else {
-                // Assicurati che in Chiamata.java ci siano i metodi getNumeroChiamato() e getDurata()
                 System.out.println((i + 1) + ": " + ultimeChiamate[i].getNumeroChiamato() +
                         " (" + ultimeChiamate[i].getDurata() + " min)");
             }
